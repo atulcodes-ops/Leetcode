@@ -18,6 +18,7 @@ My code
 | [0415-add-strings](https://github.com/atulcodes-ops/Leetcode/tree/master/0415-add-strings) |
 | [0492-construct-the-rectangle](https://github.com/atulcodes-ops/Leetcode/tree/master/0492-construct-the-rectangle) |
 | [0507-perfect-number](https://github.com/atulcodes-ops/Leetcode/tree/master/0507-perfect-number) |
+| [1201-ugly-number-iii](https://github.com/atulcodes-ops/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/atulcodes-ops/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/atulcodes-ops/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/atulcodes-ops/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
@@ -35,6 +36,7 @@ My code
 | ------- |
 | [0069-sqrtx](https://github.com/atulcodes-ops/Leetcode/tree/master/0069-sqrtx) |
 | [0367-valid-perfect-square](https://github.com/atulcodes-ops/Leetcode/tree/master/0367-valid-perfect-square) |
+| [1201-ugly-number-iii](https://github.com/atulcodes-ops/Leetcode/tree/master/1201-ugly-number-iii) |
 ## Newton's Method
 |  |
 | ------- |
@@ -65,4 +67,28 @@ My code
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/atulcodes-ops/Leetcode/tree/master/1480-running-sum-of-1d-array) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/atulcodes-ops/Leetcode/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/atulcodes-ops/Leetcode/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/atulcodes-ops/Leetcode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/atulcodes-ops/Leetcode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/atulcodes-ops/Leetcode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/atulcodes-ops/Leetcode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
