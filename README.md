@@ -14,6 +14,7 @@ My code
 | [0367-valid-perfect-square](https://github.com/atulcodes-ops/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/atulcodes-ops/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/atulcodes-ops/Leetcode/tree/master/0415-add-strings) |
+| [0492-construct-the-rectangle](https://github.com/atulcodes-ops/Leetcode/tree/master/0492-construct-the-rectangle) |
 ## Array
 |  |
 | ------- |
