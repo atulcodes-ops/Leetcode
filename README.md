@@ -11,6 +11,7 @@ My code
 | [0069-sqrtx](https://github.com/atulcodes-ops/Leetcode/tree/master/0069-sqrtx) |
 | [0171-excel-sheet-column-number](https://github.com/atulcodes-ops/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0326-power-of-three](https://github.com/atulcodes-ops/Leetcode/tree/master/0326-power-of-three) |
+| [0367-valid-perfect-square](https://github.com/atulcodes-ops/Leetcode/tree/master/0367-valid-perfect-square) |
 ## Array
 |  |
 | ------- |
@@ -19,6 +20,7 @@ My code
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/atulcodes-ops/Leetcode/tree/master/0069-sqrtx) |
+| [0367-valid-perfect-square](https://github.com/atulcodes-ops/Leetcode/tree/master/0367-valid-perfect-square) |
 ## Newton's Method
 |  |
 | ------- |
