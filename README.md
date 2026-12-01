@@ -29,6 +29,7 @@ My code
 | [0066-plus-one](https://github.com/atulcodes-ops/Leetcode/tree/master/0066-plus-one) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/atulcodes-ops/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/atulcodes-ops/Leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [1929-concatenation-of-array](https://github.com/atulcodes-ops/Leetcode/tree/master/1929-concatenation-of-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -54,6 +55,7 @@ My code
 | ------- |
 | [0412-fizz-buzz](https://github.com/atulcodes-ops/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/atulcodes-ops/Leetcode/tree/master/0415-add-strings) |
+| [1929-concatenation-of-array](https://github.com/atulcodes-ops/Leetcode/tree/master/1929-concatenation-of-array) |
 ## Bit Manipulation
 |  |
 | ------- |
