@@ -17,6 +17,7 @@ My code
 | [0415-add-strings](https://github.com/atulcodes-ops/Leetcode/tree/master/0415-add-strings) |
 | [0492-construct-the-rectangle](https://github.com/atulcodes-ops/Leetcode/tree/master/0492-construct-the-rectangle) |
 | [0507-perfect-number](https://github.com/atulcodes-ops/Leetcode/tree/master/0507-perfect-number) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/atulcodes-ops/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/atulcodes-ops/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/atulcodes-ops/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2235-add-two-integers](https://github.com/atulcodes-ops/Leetcode/tree/master/2235-add-two-integers) |
@@ -25,6 +26,7 @@ My code
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/atulcodes-ops/Leetcode/tree/master/0066-plus-one) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/atulcodes-ops/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Binary Search
 |  |
 | ------- |
