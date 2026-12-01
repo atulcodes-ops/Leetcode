@@ -10,6 +10,7 @@ My code
 | [0066-plus-one](https://github.com/atulcodes-ops/Leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/atulcodes-ops/Leetcode/tree/master/0069-sqrtx) |
 | [0171-excel-sheet-column-number](https://github.com/atulcodes-ops/Leetcode/tree/master/0171-excel-sheet-column-number) |
+| [0326-power-of-three](https://github.com/atulcodes-ops/Leetcode/tree/master/0326-power-of-three) |
 ## Array
 |  |
 | ------- |
@@ -26,4 +27,8 @@ My code
 |  |
 | ------- |
 | [0171-excel-sheet-column-number](https://github.com/atulcodes-ops/Leetcode/tree/master/0171-excel-sheet-column-number) |
+## Recursion
+|  |
+| ------- |
+| [0326-power-of-three](https://github.com/atulcodes-ops/Leetcode/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
