@@ -19,6 +19,7 @@ My code
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/atulcodes-ops/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/atulcodes-ops/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2235-add-two-integers](https://github.com/atulcodes-ops/Leetcode/tree/master/2235-add-two-integers) |
+| [2894-divisible-and-non-divisible-sums-difference](https://github.com/atulcodes-ops/Leetcode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 ## Array
 |  |
 | ------- |
