@@ -45,6 +45,7 @@ My code
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/atulcodes-ops/Leetcode/tree/master/0020-valid-parentheses) |
 | [0171-excel-sheet-column-number](https://github.com/atulcodes-ops/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0412-fizz-buzz](https://github.com/atulcodes-ops/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/atulcodes-ops/Leetcode/tree/master/0415-add-strings) |
@@ -113,4 +114,12 @@ My code
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/atulcodes-ops/Leetcode/tree/master/1202-smallest-string-with-swaps) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/atulcodes-ops/Leetcode/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/atulcodes-ops/Leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
