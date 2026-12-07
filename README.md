@@ -46,6 +46,7 @@ My code
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/atulcodes-ops/Leetcode/tree/master/0020-valid-parentheses) |
+| [0058-length-of-last-word](https://github.com/atulcodes-ops/Leetcode/tree/master/0058-length-of-last-word) |
 | [0171-excel-sheet-column-number](https://github.com/atulcodes-ops/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0412-fizz-buzz](https://github.com/atulcodes-ops/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/atulcodes-ops/Leetcode/tree/master/0415-add-strings) |
