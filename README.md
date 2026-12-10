@@ -52,6 +52,7 @@ My code
 | [0168-excel-sheet-column-title](https://github.com/atulcodes-ops/Leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/atulcodes-ops/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0344-reverse-string](https://github.com/atulcodes-ops/Leetcode/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/atulcodes-ops/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0412-fizz-buzz](https://github.com/atulcodes-ops/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/atulcodes-ops/Leetcode/tree/master/0415-add-strings) |
 | [1202-smallest-string-with-swaps](https://github.com/atulcodes-ops/Leetcode/tree/master/1202-smallest-string-with-swaps) |
@@ -133,4 +134,5 @@ My code
 | ------- |
 | [0125-valid-palindrome](https://github.com/atulcodes-ops/Leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/atulcodes-ops/Leetcode/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/atulcodes-ops/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 <!---LeetCode Topics End-->
