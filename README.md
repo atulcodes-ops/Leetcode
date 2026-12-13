@@ -57,6 +57,7 @@ My code
 | [0415-add-strings](https://github.com/atulcodes-ops/Leetcode/tree/master/0415-add-strings) |
 | [0434-number-of-segments-in-a-string](https://github.com/atulcodes-ops/Leetcode/tree/master/0434-number-of-segments-in-a-string) |
 | [0459-repeated-substring-pattern](https://github.com/atulcodes-ops/Leetcode/tree/master/0459-repeated-substring-pattern) |
+| [0482-license-key-formatting](https://github.com/atulcodes-ops/Leetcode/tree/master/0482-license-key-formatting) |
 | [1202-smallest-string-with-swaps](https://github.com/atulcodes-ops/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [3110-score-of-a-string](https://github.com/atulcodes-ops/Leetcode/tree/master/3110-score-of-a-string) |
 ## Recursion
