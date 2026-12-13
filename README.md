@@ -61,6 +61,7 @@ My code
 | [0520-detect-capital](https://github.com/atulcodes-ops/Leetcode/tree/master/0520-detect-capital) |
 | [0551-student-attendance-record-i](https://github.com/atulcodes-ops/Leetcode/tree/master/0551-student-attendance-record-i) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/atulcodes-ops/Leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0696-count-binary-substrings](https://github.com/atulcodes-ops/Leetcode/tree/master/0696-count-binary-substrings) |
 | [1202-smallest-string-with-swaps](https://github.com/atulcodes-ops/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [3110-score-of-a-string](https://github.com/atulcodes-ops/Leetcode/tree/master/3110-score-of-a-string) |
 ## Recursion
@@ -142,6 +143,7 @@ My code
 | [0344-reverse-string](https://github.com/atulcodes-ops/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/atulcodes-ops/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/atulcodes-ops/Leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0696-count-binary-substrings](https://github.com/atulcodes-ops/Leetcode/tree/master/0696-count-binary-substrings) |
 ## String Matching
 |  |
 | ------- |
