@@ -59,6 +59,7 @@ My code
 | [0459-repeated-substring-pattern](https://github.com/atulcodes-ops/Leetcode/tree/master/0459-repeated-substring-pattern) |
 | [0482-license-key-formatting](https://github.com/atulcodes-ops/Leetcode/tree/master/0482-license-key-formatting) |
 | [0520-detect-capital](https://github.com/atulcodes-ops/Leetcode/tree/master/0520-detect-capital) |
+| [0551-student-attendance-record-i](https://github.com/atulcodes-ops/Leetcode/tree/master/0551-student-attendance-record-i) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/atulcodes-ops/Leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [1202-smallest-string-with-swaps](https://github.com/atulcodes-ops/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [3110-score-of-a-string](https://github.com/atulcodes-ops/Leetcode/tree/master/3110-score-of-a-string) |
