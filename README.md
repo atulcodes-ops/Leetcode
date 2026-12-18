@@ -29,6 +29,7 @@ My code
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/atulcodes-ops/Leetcode/tree/master/0066-plus-one) |
+| [0809-expressive-words](https://github.com/atulcodes-ops/Leetcode/tree/master/0809-expressive-words) |
 | [1202-smallest-string-with-swaps](https://github.com/atulcodes-ops/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/atulcodes-ops/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/atulcodes-ops/Leetcode/tree/master/1480-running-sum-of-1d-array) |
@@ -72,6 +73,7 @@ My code
 | [0557-reverse-words-in-a-string-iii](https://github.com/atulcodes-ops/Leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0696-count-binary-substrings](https://github.com/atulcodes-ops/Leetcode/tree/master/0696-count-binary-substrings) |
 | [0709-to-lower-case](https://github.com/atulcodes-ops/Leetcode/tree/master/0709-to-lower-case) |
+| [0809-expressive-words](https://github.com/atulcodes-ops/Leetcode/tree/master/0809-expressive-words) |
 | [1202-smallest-string-with-swaps](https://github.com/atulcodes-ops/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [3110-score-of-a-string](https://github.com/atulcodes-ops/Leetcode/tree/master/3110-score-of-a-string) |
 ## Recursion
@@ -158,6 +160,7 @@ My code
 | [0443-string-compression](https://github.com/atulcodes-ops/Leetcode/tree/master/0443-string-compression) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/atulcodes-ops/Leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0696-count-binary-substrings](https://github.com/atulcodes-ops/Leetcode/tree/master/0696-count-binary-substrings) |
+| [0809-expressive-words](https://github.com/atulcodes-ops/Leetcode/tree/master/0809-expressive-words) |
 ## String Matching
 |  |
 | ------- |
