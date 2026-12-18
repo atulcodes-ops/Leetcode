@@ -56,6 +56,7 @@ My code
 | [0165-compare-version-numbers](https://github.com/atulcodes-ops/Leetcode/tree/master/0165-compare-version-numbers) |
 | [0168-excel-sheet-column-title](https://github.com/atulcodes-ops/Leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/atulcodes-ops/Leetcode/tree/master/0171-excel-sheet-column-number) |
+| [0306-additive-number](https://github.com/atulcodes-ops/Leetcode/tree/master/0306-additive-number) |
 | [0344-reverse-string](https://github.com/atulcodes-ops/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/atulcodes-ops/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0412-fizz-buzz](https://github.com/atulcodes-ops/Leetcode/tree/master/0412-fizz-buzz) |
@@ -167,4 +168,5 @@ My code
 |  |
 | ------- |
 | [0093-restore-ip-addresses](https://github.com/atulcodes-ops/Leetcode/tree/master/0093-restore-ip-addresses) |
+| [0306-additive-number](https://github.com/atulcodes-ops/Leetcode/tree/master/0306-additive-number) |
 <!---LeetCode Topics End-->
