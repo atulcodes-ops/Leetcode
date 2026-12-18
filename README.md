@@ -63,6 +63,7 @@ My code
 | [0412-fizz-buzz](https://github.com/atulcodes-ops/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/atulcodes-ops/Leetcode/tree/master/0415-add-strings) |
 | [0434-number-of-segments-in-a-string](https://github.com/atulcodes-ops/Leetcode/tree/master/0434-number-of-segments-in-a-string) |
+| [0443-string-compression](https://github.com/atulcodes-ops/Leetcode/tree/master/0443-string-compression) |
 | [0459-repeated-substring-pattern](https://github.com/atulcodes-ops/Leetcode/tree/master/0459-repeated-substring-pattern) |
 | [0482-license-key-formatting](https://github.com/atulcodes-ops/Leetcode/tree/master/0482-license-key-formatting) |
 | [0520-detect-capital](https://github.com/atulcodes-ops/Leetcode/tree/master/0520-detect-capital) |
@@ -153,6 +154,7 @@ My code
 | [0165-compare-version-numbers](https://github.com/atulcodes-ops/Leetcode/tree/master/0165-compare-version-numbers) |
 | [0344-reverse-string](https://github.com/atulcodes-ops/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/atulcodes-ops/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0443-string-compression](https://github.com/atulcodes-ops/Leetcode/tree/master/0443-string-compression) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/atulcodes-ops/Leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0696-count-binary-substrings](https://github.com/atulcodes-ops/Leetcode/tree/master/0696-count-binary-substrings) |
 ## String Matching
