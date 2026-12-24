@@ -88,6 +88,7 @@ My code
 | [1507-reformat-date](https://github.com/atulcodes-ops/Leetcode/tree/master/1507-reformat-date) |
 | [1528-shuffle-string](https://github.com/atulcodes-ops/Leetcode/tree/master/1528-shuffle-string) |
 | [1694-reformat-phone-number](https://github.com/atulcodes-ops/Leetcode/tree/master/1694-reformat-phone-number) |
+| [2129-capitalize-the-title](https://github.com/atulcodes-ops/Leetcode/tree/master/2129-capitalize-the-title) |
 | [3110-score-of-a-string](https://github.com/atulcodes-ops/Leetcode/tree/master/3110-score-of-a-string) |
 ## Recursion
 |  |
