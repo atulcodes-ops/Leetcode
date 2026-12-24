@@ -38,6 +38,7 @@ My code
 | [0809-expressive-words](https://github.com/atulcodes-ops/Leetcode/tree/master/0809-expressive-words) |
 | [1202-smallest-string-with-swaps](https://github.com/atulcodes-ops/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/atulcodes-ops/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1470-shuffle-the-array](https://github.com/atulcodes-ops/Leetcode/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/atulcodes-ops/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1929-concatenation-of-array](https://github.com/atulcodes-ops/Leetcode/tree/master/1929-concatenation-of-array) |
 ## Binary Search
