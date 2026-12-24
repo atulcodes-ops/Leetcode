@@ -40,6 +40,7 @@ My code
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/atulcodes-ops/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1470-shuffle-the-array](https://github.com/atulcodes-ops/Leetcode/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/atulcodes-ops/Leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [1672-richest-customer-wealth](https://github.com/atulcodes-ops/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/atulcodes-ops/Leetcode/tree/master/1929-concatenation-of-array) |
 ## Binary Search
 |  |
@@ -187,4 +188,8 @@ My code
 | ------- |
 | [0093-restore-ip-addresses](https://github.com/atulcodes-ops/Leetcode/tree/master/0093-restore-ip-addresses) |
 | [0306-additive-number](https://github.com/atulcodes-ops/Leetcode/tree/master/0306-additive-number) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/atulcodes-ops/Leetcode/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
