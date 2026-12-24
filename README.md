@@ -28,6 +28,7 @@ My code
 | [2413-smallest-even-multiple](https://github.com/atulcodes-ops/Leetcode/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/atulcodes-ops/Leetcode/tree/master/2469-convert-the-temperature) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/atulcodes-ops/Leetcode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
+| [3099-harshad-number](https://github.com/atulcodes-ops/Leetcode/tree/master/3099-harshad-number) |
 ## Array
 |  |
 | ------- |
