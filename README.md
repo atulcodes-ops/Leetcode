@@ -27,6 +27,7 @@ My code
 | [2235-add-two-integers](https://github.com/atulcodes-ops/Leetcode/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/atulcodes-ops/Leetcode/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/atulcodes-ops/Leetcode/tree/master/2469-convert-the-temperature) |
+| [2485-find-the-pivot-integer](https://github.com/atulcodes-ops/Leetcode/tree/master/2485-find-the-pivot-integer) |
 | [2652-sum-multiples](https://github.com/atulcodes-ops/Leetcode/tree/master/2652-sum-multiples) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/atulcodes-ops/Leetcode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3099-harshad-number](https://github.com/atulcodes-ops/Leetcode/tree/master/3099-harshad-number) |
@@ -102,6 +103,7 @@ My code
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/atulcodes-ops/Leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [2485-find-the-pivot-integer](https://github.com/atulcodes-ops/Leetcode/tree/master/2485-find-the-pivot-integer) |
 ## Combinatorics
 |  |
 | ------- |
