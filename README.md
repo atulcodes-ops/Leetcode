@@ -40,6 +40,7 @@ My code
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/atulcodes-ops/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1470-shuffle-the-array](https://github.com/atulcodes-ops/Leetcode/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/atulcodes-ops/Leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [1528-shuffle-string](https://github.com/atulcodes-ops/Leetcode/tree/master/1528-shuffle-string) |
 | [1672-richest-customer-wealth](https://github.com/atulcodes-ops/Leetcode/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/atulcodes-ops/Leetcode/tree/master/1929-concatenation-of-array) |
 ## Binary Search
@@ -83,6 +84,7 @@ My code
 | [0709-to-lower-case](https://github.com/atulcodes-ops/Leetcode/tree/master/0709-to-lower-case) |
 | [0809-expressive-words](https://github.com/atulcodes-ops/Leetcode/tree/master/0809-expressive-words) |
 | [1202-smallest-string-with-swaps](https://github.com/atulcodes-ops/Leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [1528-shuffle-string](https://github.com/atulcodes-ops/Leetcode/tree/master/1528-shuffle-string) |
 | [3110-score-of-a-string](https://github.com/atulcodes-ops/Leetcode/tree/master/3110-score-of-a-string) |
 ## Recursion
 |  |
