@@ -83,6 +83,7 @@ My code
 | [0696-count-binary-substrings](https://github.com/atulcodes-ops/Leetcode/tree/master/0696-count-binary-substrings) |
 | [0709-to-lower-case](https://github.com/atulcodes-ops/Leetcode/tree/master/0709-to-lower-case) |
 | [0809-expressive-words](https://github.com/atulcodes-ops/Leetcode/tree/master/0809-expressive-words) |
+| [0824-goat-latin](https://github.com/atulcodes-ops/Leetcode/tree/master/0824-goat-latin) |
 | [1202-smallest-string-with-swaps](https://github.com/atulcodes-ops/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1528-shuffle-string](https://github.com/atulcodes-ops/Leetcode/tree/master/1528-shuffle-string) |
 | [3110-score-of-a-string](https://github.com/atulcodes-ops/Leetcode/tree/master/3110-score-of-a-string) |
