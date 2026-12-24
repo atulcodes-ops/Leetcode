@@ -25,6 +25,7 @@ My code
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/atulcodes-ops/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/atulcodes-ops/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2235-add-two-integers](https://github.com/atulcodes-ops/Leetcode/tree/master/2235-add-two-integers) |
+| [2413-smallest-even-multiple](https://github.com/atulcodes-ops/Leetcode/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/atulcodes-ops/Leetcode/tree/master/2469-convert-the-temperature) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/atulcodes-ops/Leetcode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 ## Array
@@ -107,6 +108,7 @@ My code
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/atulcodes-ops/Leetcode/tree/master/1201-ugly-number-iii) |
+| [2413-smallest-even-multiple](https://github.com/atulcodes-ops/Leetcode/tree/master/2413-smallest-even-multiple) |
 ## Least Common Multiple
 |  |
 | ------- |
