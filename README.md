@@ -20,6 +20,7 @@ My code
 | [0326-power-of-three](https://github.com/atulcodes-ops/Leetcode/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/atulcodes-ops/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0384-shuffle-an-array](https://github.com/atulcodes-ops/Leetcode/tree/master/0384-shuffle-an-array) |
+| [0390-elimination-game](https://github.com/atulcodes-ops/Leetcode/tree/master/0390-elimination-game) |
 | [0412-fizz-buzz](https://github.com/atulcodes-ops/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/atulcodes-ops/Leetcode/tree/master/0415-add-strings) |
 | [0492-construct-the-rectangle](https://github.com/atulcodes-ops/Leetcode/tree/master/0492-construct-the-rectangle) |
@@ -103,6 +104,7 @@ My code
 | ------- |
 | [0231-power-of-two](https://github.com/atulcodes-ops/Leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/atulcodes-ops/Leetcode/tree/master/0326-power-of-three) |
+| [0390-elimination-game](https://github.com/atulcodes-ops/Leetcode/tree/master/0390-elimination-game) |
 | [0394-decode-string](https://github.com/atulcodes-ops/Leetcode/tree/master/0394-decode-string) |
 ## Simulation
 |  |
