@@ -14,6 +14,7 @@ My code
 | [0168-excel-sheet-column-title](https://github.com/atulcodes-ops/Leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/atulcodes-ops/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/atulcodes-ops/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
+| [0223-rectangle-area](https://github.com/atulcodes-ops/Leetcode/tree/master/0223-rectangle-area) |
 | [0231-power-of-two](https://github.com/atulcodes-ops/Leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/atulcodes-ops/Leetcode/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/atulcodes-ops/Leetcode/tree/master/0367-valid-perfect-square) |
@@ -202,4 +203,8 @@ My code
 | ------- |
 | [0048-rotate-image](https://github.com/atulcodes-ops/Leetcode/tree/master/0048-rotate-image) |
 | [1672-richest-customer-wealth](https://github.com/atulcodes-ops/Leetcode/tree/master/1672-richest-customer-wealth) |
+## Geometry
+|  |
+| ------- |
+| [0223-rectangle-area](https://github.com/atulcodes-ops/Leetcode/tree/master/0223-rectangle-area) |
 <!---LeetCode Topics End-->
