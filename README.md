@@ -8,6 +8,7 @@ My code
 | ------- |
 | [0007-reverse-integer](https://github.com/atulcodes-ops/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/atulcodes-ops/Leetcode/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/atulcodes-ops/Leetcode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/atulcodes-ops/Leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/atulcodes-ops/Leetcode/tree/master/0069-sqrtx) |
 | [0168-excel-sheet-column-title](https://github.com/atulcodes-ops/Leetcode/tree/master/0168-excel-sheet-column-title) |
@@ -34,6 +35,7 @@ My code
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/atulcodes-ops/Leetcode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/atulcodes-ops/Leetcode/tree/master/0066-plus-one) |
 | [0809-expressive-words](https://github.com/atulcodes-ops/Leetcode/tree/master/0809-expressive-words) |
 | [1202-smallest-string-with-swaps](https://github.com/atulcodes-ops/Leetcode/tree/master/1202-smallest-string-with-swaps) |
@@ -197,5 +199,6 @@ My code
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/atulcodes-ops/Leetcode/tree/master/0048-rotate-image) |
 | [1672-richest-customer-wealth](https://github.com/atulcodes-ops/Leetcode/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
