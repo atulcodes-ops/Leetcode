@@ -24,6 +24,7 @@ My code
 | [0400-nth-digit](https://github.com/atulcodes-ops/Leetcode/tree/master/0400-nth-digit) |
 | [0412-fizz-buzz](https://github.com/atulcodes-ops/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/atulcodes-ops/Leetcode/tree/master/0415-add-strings) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/atulcodes-ops/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0492-construct-the-rectangle](https://github.com/atulcodes-ops/Leetcode/tree/master/0492-construct-the-rectangle) |
 | [0507-perfect-number](https://github.com/atulcodes-ops/Leetcode/tree/master/0507-perfect-number) |
 | [0728-self-dividing-numbers](https://github.com/atulcodes-ops/Leetcode/tree/master/0728-self-dividing-numbers) |
@@ -44,6 +45,7 @@ My code
 | [0048-rotate-image](https://github.com/atulcodes-ops/Leetcode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/atulcodes-ops/Leetcode/tree/master/0066-plus-one) |
 | [0384-shuffle-an-array](https://github.com/atulcodes-ops/Leetcode/tree/master/0384-shuffle-an-array) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/atulcodes-ops/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0809-expressive-words](https://github.com/atulcodes-ops/Leetcode/tree/master/0809-expressive-words) |
 | [1202-smallest-string-with-swaps](https://github.com/atulcodes-ops/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/atulcodes-ops/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
